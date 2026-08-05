@@ -20,7 +20,6 @@
 
 **Entrega**
 - [[12 Manual de marca y diseno]]
-- [[13 Prompt de Google Stitch]]
 - [[14 Mockups]]
 
 ---

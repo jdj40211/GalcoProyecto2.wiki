@@ -1,8 +1,7 @@
 # 14 · Mockups de la aplicación
 
-> 28 pantallas de alta fidelidad, renderizadas a PNG desde HTML y CSS sobre el sistema de
-> diseño definido en [[12 Manual de marca y diseno]]. Escritorio 1440x900 y móvil 390x844,
-> ambos a 2x.
+> 28 pantallas de alta fidelidad del sistema, sobre la identidad de marca definida en
+> [[12 Manual de marca y diseno]]. Escritorio 1440x900 y móvil 390x844.
 
 ---
 
@@ -212,19 +211,4 @@ Deslizar a la derecha aprueba, a la izquierda rechaza.
 
 ---
 
-## Cómo se generaron
-
-Los mockups no son imágenes dibujadas: son HTML y CSS reales renderizados con Chrome
-headless. Eso garantiza que el sistema de diseño sea idéntico en las 28 pantallas y que
-el código sea el punto de partida directo del desarrollo del Release 1.
-
-| Archivo | Rol |
-|---|---|
-| `ds.css` | Sistema de diseño: tokens, componentes, tablas, chips, wizard, reglas móviles |
-| `build.py` | Generador con el layout compartido (barra lateral, barra superior, helpers) |
-| `p_*.py` | Contenido de cada módulo |
-| `render.sh` | Render a PNG 2x con Chrome headless |
-
----
-
-**Anterior:** [[13 Prompt de Google Stitch]] · **Volver a:** [[Home]]
+**Anterior:** [[12 Manual de marca y diseno]] · **Volver a:** [[Home]]
