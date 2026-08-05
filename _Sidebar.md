@@ -22,6 +22,7 @@
 - [[11 Guion de sustentacion]]
 - [[12 Manual de marca y diseno]]
 - [[13 Prompt de Google Stitch]]
+- [[14 Mockups]]
 
 ---
 `#0053A1` · `#7DB928`

@@ -10,9 +10,11 @@
 |---|---|---|
 | Boceto de dashboard (indicadores clave + tabla de cotizaciones) | Listo | Boceto de baja fidelidad |
 | Arquitectura técnica de la solución | Listo | Diagrama de componentes |
-| Pantallas de alta fidelidad, desktop y móvil, de todos los módulos | En generación | **Google Stitch** |
+| Pantallas de alta fidelidad, desktop y móvil, de todos los módulos | **Listo · 28 pantallas** | HTML/CSS renderizado a PNG |
 
-Los prompts completos para generar las pantallas de alta fidelidad están en **[[13 Prompt de Google Stitch]]**.
+Las 28 pantallas terminadas están en **[[14 Mockups]]**.
+
+Los prompts alternativos para regenerarlas con Google Stitch están en **[[13 Prompt de Google Stitch]]**.
 
 ---
 
