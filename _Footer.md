@@ -1,1 +1,1 @@
-GALCO S.A.S. · Proyecto Integrador 2 · Sprint 0 · *Trabajo bien Hecho!*
+GALCO S.A.S. · Proyecto Integrador 2 · Sprint 1 · *Trabajo bien Hecho!*

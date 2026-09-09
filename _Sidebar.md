@@ -18,9 +18,18 @@
 - [[09 Stack tecnologico]]
 - [[10 Competencia y ventaja competitiva]]
 
-**Entrega**
+**Diseño**
 - [[12 Manual de marca y diseno]]
 - [[14 Mockups]]
+
+**Sprint 1**
+- [[15 Sprint 1 Plan de negocio]]
+- [[16 Sprint 1 Backlog y trazabilidad]]
+- [[17 Sprint 1 Pruebas funcionales]]
+- [[18 Calidad del software]]
+- [[19 Ceremonias Sprint 1]]
+- [[20 Sustentacion Sprint 1]]
+- [[21 Sprint 1 Checklist]]
 
 ---
 `#0053A1` · `#7DB928`
