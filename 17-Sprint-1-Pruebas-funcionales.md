@@ -70,6 +70,10 @@ Las capturas se regeneran con `npm run test:e2e` después de compilar el fronten
 | Bug                                                                                                | HU    | CP    | Severidad | Estado                 | Evidencia                  |
 | -------------------------------------------------------------------------------------------------- | ----- | ----- | --------- | ---------------------- | -------------------------- |
 | BUG-LOCAL-01: la corrección OCR se calculaba pero se enviaba con un nombre de variable inexistente | HU-25 | CP-17 | Media     | Corregido y verificado | `ValidationView.vue` + E2E |
+| BUG-LOCAL-02: al subir un comprobante, la extracción OCR siempre devuelve los mismos datos (fecha, valor, NIT, proveedor) sin importar el contenido real del archivo. Causa raíz: el backend estaba operando con `OCR_PROVIDER=demo` (valor por defecto cuando no existe `backend/.env`), que simula la respuesta de la IA con datos fijos en vez de leer el archivo subido. | HU-25 | CP-16 | Media | Abierto | `ocr.service.js` (función `demo()`) + `config/index.js` (`OCR_PROVIDER`) + `UploadView.vue` / `ValidationView.vue` |
+
+
+
 
 ## Evidencia requerida para cierre
 
