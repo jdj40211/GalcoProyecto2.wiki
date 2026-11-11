@@ -10,6 +10,10 @@ El módulo de Hojas de vida permanece como iniciativa del Product Backlog de Spr
 
 ## Índice
 
+### Entrega Sprint 3
+
+- [Resultados de las pruebas de usabilidad](29-Sprint-3-Resultados-usabilidad)
+
 ### Entrega Sprint 2
 
 - [Alcance y trazabilidad](22-Sprint-2-Alcance-y-trazabilidad)
